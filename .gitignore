@@ -1,0 +1,41 @@
+# Maven
+/target/
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IDEs and editors
+/.idea/
+*.iml
+*.ipr
+*.iws
+/.vscode/
+.classpath
+.project
+.settings/
+
+# Build folders
+/out/
+/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment
+.env
+
+# Others
+generated-sources/
+
+# Keep maven wrapper jar tracked (if present) - don't ignore .mvn folder by default
+# If you want to ignore local build artifacts add additional patterns above
